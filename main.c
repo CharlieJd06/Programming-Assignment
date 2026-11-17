@@ -3,6 +3,10 @@
 
 int main()
 {
-    printf("Hello world!\n");
+int i;
+    printf("Enter integer: ");
+    scanf ("%d", &i);
+
+    printf("%d", i);
     return 0;
 }
