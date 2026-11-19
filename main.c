@@ -1,12 +1,15 @@
-#include <stdio.h>
-#include <stdlib.h>
-
-int main()
+typedef struct
 {
-int i;
-    printf("Enter integer: ");
-    scanf ("%d", &i);
+    int size;
+    char cell[3][4];
 
-    printf("%d", i);
-    return 0;
-}
+}Board;
+void board_intit(Board *b, int size);
+
+
+void board_draw(Board*b);
+
+
+
+
+int board_move(Board*b, int ch,char m);
