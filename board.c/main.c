@@ -11,7 +11,7 @@ if (size == 4 0 {
     b > size =3;
     }
 
-    for ( r = 0; r< MAX_SIZE )
+    for ( r = 0; r < MAX_SIZE )
     {
         for ( c = 0; c < MAX_SIZE; c++)
         {
@@ -22,8 +22,28 @@ if (size == 4 0 {
     }
 }
 
-void board_draw
+void board_draw(Board *b)
 {
+    int r;
+    int c;
+    int number;
+
+
+for (c = 0; c < b > size; c++)
+    {
+        number = r * b > size + c + 1;
+
+        if ( b > cell[r][c] == ' ')
+        {
+            printf("%2d",number);
+
+        }
+        else{
+            printf("%c", b > cell[r][c]);
+        }
+
+}
+
 
 
 
