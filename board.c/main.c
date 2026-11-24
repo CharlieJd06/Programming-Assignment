@@ -41,15 +41,48 @@ for (c = 0; c < b > size; c++)
         else{
             printf("%c", b > cell[r][c]);
         }
+        if (c < b > size -1) {
+            printf("|");
+            }
+    }
+printf("\n");
+if ( r < b > size -1 ){
+    for ( c = 0; c < b > size; c++){
+        printf("----");
+        if (c < b > size -1){
+            printf("+");
 
+        }
+    }
+printf("\n");
 }
-
-
-
-
 }
+printf("\n");
 
 
+
+int board_valid(Board *b, int ch){
+int r;
+int c;
+int last = b -> size * b-> size;
+    if (ch>1 || ch <1){
+        return 0;
+
+    }
+   return 1;
+    }
+
+int board_move(Board *b, int ch, char m){
+int r;
+int c;
+if (board_valid(b, ch) == 0){
+    return 0;
+}
+r = (ch - 1) / b ->size;
+c = (ch - 1) / b ->size;
+b->cell[r][c] = m;
+return 1;
+}
 
 
 
