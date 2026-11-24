@@ -1,21 +1,21 @@
 #include <stdio.h>
 #include "board.h"
 
-void board_init(board *b, int size)
+void board_init(Board *b, int size)
 {
 int r;
 int c;
-if (size == 4 0 {
-    b > size =4;
+if (size == 4 ) {
+    b -> size =4;
     }else{
-    b > size =3;
+    b -> size =3;
     }
 
-    for ( r = 0; r < MAX_SIZE )
+    for ( r = 0; r < MAX_SIZE; r++ )
     {
         for ( c = 0; c < MAX_SIZE; c++)
         {
-            b > cell[r][c] = ' ';
+            b -> cell[r][c] = ' ';
 
         }
 
@@ -29,37 +29,36 @@ void board_draw(Board *b)
     int number;
 
 
-for (c = 0; c < b > size; c++)
+for (c = 0; c < b -> size; c++)
     {
-        number = r * b > size + c + 1;
+        number = r * b -> size + c + 1;
 
-        if ( b > cell[r][c] == ' ')
+        if ( b -> cell[r][c] == ' ')
         {
             printf("%2d",number);
 
         }
         else{
-            printf("%c", b > cell[r][c]);
+            printf("%c", b -> cell[r][c]);
         }
-        if (c < b > size -1) {
+        if (c < b -> size -1) {
             printf("|");
             }
     }
 printf("\n");
-if ( r < b > size -1 ){
-    for ( c = 0; c < b > size; c++){
+if ( r < b -> size -1 ){
+    for ( c = 0; c < b -> size; c++){
         printf("----");
-        if (c < b > size -1){
+        if (c < b -> size -1){
             printf("+");
 
         }
     }
 printf("\n");
 }
-}
+
 printf("\n");
-
-
+}
 
 int board_valid(Board *b, int ch){
 int r;
@@ -85,7 +84,7 @@ return 1;
 }
 
 int board_win(Board*b, char m ){
-int n = b->size
+int n = b->size;
 int count;
 
 for ( int r = 0; r< n; r++)
@@ -126,7 +125,7 @@ if (count == n){
     return 1;
 }
 count = 0;
-for ( r = 0; r < n; r++){
+for (int r = 0; r < n; r++){
     if (b->cell[r][n-1-r]==m)
     {
         count++;
@@ -156,7 +155,7 @@ if(board_win(b, m) == 1){
 } else if (board_full(b)==1){
            return DRAW;
            }else{
-           return STILL_PLAYING
+           return STILL_PLAYING;
            }
 }
 
