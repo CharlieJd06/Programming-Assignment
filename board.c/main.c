@@ -84,6 +84,35 @@ b->cell[r][c] = m;
 return 1;
 }
 
+int board_win(Board*b, char m ){
+int n = b->size
+int count;
+
+for ( int r = 0; r< n; r++)
+    {
+    count = 0;
+    for (int c = 0; c< n; c++)
+    {
+        if (b ->cell[r][c] == m)
+        {
+            count++;
+        }
+    }
+    if (count == n){
+        return 1;
+    }
+}
+
+
+
+
+
+
+
+
+
+}
+
 
 
 
