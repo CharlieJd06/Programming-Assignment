@@ -104,6 +104,18 @@ for ( int r = 0; r< n; r++)
 }
 
 
+for (int c = 0; c < n; c++){
+   count = 0;
+   for (int r = 0; r<n; r++){
+    if (b->cell[r][c] == m)
+    {
+        count++;
+    }
+   }
+   if (count == n) {
+    return 1;
+   }
+}
 
 
 
