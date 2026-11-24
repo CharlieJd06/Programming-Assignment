@@ -116,14 +116,52 @@ for (int c = 0; c < n; c++){
     return 1;
    }
 }
-
-
-
-
-
-
-
+count = 0;
+for (int r = 0; r < n; r++){
+    if (b->cell[r][r]==m){
+        count++;
+    }
 }
+if (count == n){
+    return 1;
+}
+count = 0;
+for ( r = 0; r < n; r++){
+    if (b->cell[r][n-1-r]==m)
+    {
+        count++;
+
+    }
+    return 0;
+}
+}
+int board_full(Board*b){
+for (int r = 0; r < b-> size; r++){
+    for (int c = 0; c < b ->size;c++){
+     if (b->cell[r][c]== ' '){
+        return 0;
+     }
+    }
+}
+return 1;
+}
+
+
+
+
+
+int board_status(Board*b, char m){
+if(board_win(b, m) == 1){
+    return WIN;
+} else if (board_full(b)==1){
+           return DRAW;
+           }else{
+           return STILL_PLAYING
+           }
+}
+
+
+
 
 
 
