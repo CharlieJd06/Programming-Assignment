@@ -19,6 +19,9 @@
 				<Option compiler="gcc-mingw32" />
 			</Target>
 		</Build>
+		<Unit filename="board.h.c">
+			<Option compilerVar="CC" />
+		</Unit>
 		<Unit filename="main.c">
 			<Option compilerVar="CC" />
 		</Unit>

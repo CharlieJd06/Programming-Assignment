@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include "board.h"
+#include <board.h>
 
 void board_init(Board *b, int size)
 {

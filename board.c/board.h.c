@@ -1,3 +1,5 @@
+#define board.h
+
 typedef struct
 {
     int size;
