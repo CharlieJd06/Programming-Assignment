@@ -31,7 +31,7 @@ void board_draw(Board *b)
 
 for (c = 0; c < (*b)size; c++)
     {
-        number = r * b -> size + c + 1;
+        number = r * (b*)size + c + 1;
 
         if ( (*b)cell[r][c] == ' ')
         {
